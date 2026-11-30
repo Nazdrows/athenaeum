@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Athenaeum: historia, cultura y actualidad en una edición diaria.">
+    <meta name="theme-color" content="#18231f">
+    <title>Athenaeum — El conocimiento como hábito</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <div class="top-rule"></div>
+    <header class="site-header">
+      <a class="wordmark" href="#portada" aria-label="Athenaeum, ir a portada">
+        <span class="wordmark__name">Athenaeum</span>
+        <span class="wordmark__motto">El conocimiento como hábito</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navegación principal">
+        <a href="#portada">Hoy</a>
+        <a href="#hemeroteca">Hemeroteca</a>
+        <a href="#proyecto">El proyecto</a>
+      </nav>
+      <div class="header-tools">
+        <button class="icon-button" id="font-size-toggle" type="button" aria-label="Cambiar tamaño de letra" title="Cambiar tamaño de letra">aA</button>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Activar modo oscuro" title="Activar modo oscuro">
+          <span aria-hidden="true">◐</span>
+        </button>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="edition-intro" id="portada" aria-labelledby="edition-label">
+        <div>
+          <p class="eyebrow">Edición diaria · <span id="edition-date">cargando edición</span></p>
+          <p class="edition-note" id="edition-note">Preparando la edición.</p>
+        </div>
+        <p class="issue-number" id="issue-number">N.º —</p>
+      </section>
+
+      <section class="feature-grid" aria-label="Lecturas de la edición">
+        <article class="lead-story" id="lead-story"></article>
+        <div class="secondary-stories" id="secondary-stories"></div>
+      </section>
+
+      <section class="reading-promise">
+        <p class="eyebrow">Una lectura a la vez</p>
+        <p>Historia de México, cultura universal y actualidad mundial: tres ensayos para leer con pausa, fuentes a la vista y preguntas para pensar.</p>
+      </section>
+
+      <section class="archive-section" id="hemeroteca" aria-labelledby="archive-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Archivo vivo</p>
+            <h1 id="archive-heading">Hemeroteca</h1>
+          </div>
+          <p class="section-deck">Consulta cada edición, filtra por serie o busca una idea, un lugar o un personaje.</p>
+        </div>
+        <div class="archive-controls">
+          <label class="search-control" for="archive-search">
+            <span class="visually-hidden">Buscar en Athenaeum</span>
+            <input id="archive-search" type="search" autocomplete="off" placeholder="Buscar en todas las lecturas">
+          </label>
+          <label class="select-control" for="edition-select">
+            <span class="visually-hidden">Elegir edición</span>
+            <select id="edition-select" aria-label="Elegir edición"></select>
+          </label>
+        </div>
+        <div class="filter-row" aria-label="Filtrar por serie">
+          <button class="filter-chip is-active" type="button" data-filter="all">Todo</button>
+          <button class="filter-chip" type="button" data-filter="historia-mexico">Historia de México</button>
+          <button class="filter-chip" type="button" data-filter="cultura-universal">Cultura universal</button>
+          <button class="filter-chip" type="button" data-filter="actualidad-mundial">Actualidad mundial</button>
+        </div>
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="archive-list" id="archive-list"></div>
+      </section>
+
+      <section class="project-section" id="proyecto" aria-labelledby="project-heading">
+        <div>
+          <p class="eyebrow">Un proyecto sin publicidad</p>
+          <h1 id="project-heading">Aprender todos los días deja huella.</h1>
+        </div>
+        <div class="project-copy">
+          <p>Athenaeum reúne tres lecturas diarias de nivel universitario accesible. Cada texto conserva sus citas, bibliografía y tres preguntas opcionales; la hemeroteca crece sin borrar el camino recorrido.</p>
+          <p class="muted">El contenido mostrado durante la puesta en marcha está identificado como demostración. Las imágenes de demostración proceden de obras o fotografías con licencia compatible para publicación pública y llevan crédito junto a cada lectura.</p>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="reader" id="reader" aria-labelledby="reader-title">
+      <button class="reader__close" id="reader-close" type="button" aria-label="Cerrar lectura">Cerrar</button>
+      <article id="reader-content"></article>
+    </dialog>
+
+    <footer class="site-footer">
+      <span>Athenaeum</span>
+      <span>Historia · Cultura · Actualidad</span>
+      <span id="feed-status">Archivo local de demostración</span>
+    </footer>
+    <script src="site-config.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

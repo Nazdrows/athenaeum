@@ -1,0 +1,163 @@
+{
+  "source": "demo",
+  "editions": [
+    {
+      "date": "2026-12-01",
+      "issue": 1,
+      "isDemo": true,
+      "articles": [
+        {
+          "id": "mexico-tenochtitlan-demo",
+          "series": "historia-mexico",
+          "section": "Historia de México",
+          "title": "Tenochtitlan antes de la conquista: una ciudad construida sobre el agua",
+          "subtitle": "La capital mexica no fue un telón de fondo de la conquista, sino una metrópoli con ingeniería, mercados y una organización política propia.",
+          "excerpt": "Una introducción a la ciudad lacustre y a las fuentes que permiten estudiar su escala sin convertir el pasado en leyenda.",
+          "published": "2026-12-01",
+          "readTime": "10 min",
+          "tags": ["mexica", "Tenochtitlan", "Valle de México", "urbanismo"],
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Codex%20Mendoza%20folio%202r.jpg?width=1800",
+            "alt": "Página del Códice Mendoza con la fundación de Tenochtitlan.",
+            "credit": "Códice Mendoza, folio 2r · dominio público · Wikimedia Commons",
+            "source": "https://commons.wikimedia.org/wiki/File:Codex_Mendoza_folio_2r.jpg"
+          },
+          "body": [
+            "Tenochtitlan fue, antes que nada, una respuesta técnica y política a un paisaje difícil. Fundada en un islote del lago de Texcoco, se conectaba con tierra firme mediante calzadas y se abastecía por una compleja red de canales, acueductos y chinampas. La imagen de una ciudad aislada en el agua simplifica una realidad más precisa: era el centro de una cuenca densamente poblada y de alianzas cambiantes.",
+            "Las estimaciones sobre su población varían, porque dependen de cómo se delimitan la ciudad y sus áreas vecinas. Lo importante es la escala relativa: en las primeras décadas del siglo XVI, Tenochtitlan y Tlatelolco concentraban intercambio, poder ritual y administración tributaria a un nivel comparable con varias ciudades europeas de su tiempo. El mercado de Tlatelolco fue descrito por cronistas, pero esas descripciones deben leerse junto con la arqueología y los códices.",
+            "La ciudad tampoco era una utopía uniforme. El poder mexica se sostenía en obligaciones tributarias, jerarquías sociales y guerras de expansión; su arquitectura monumental expresaba ese orden. Las fuentes indígenas y coloniales permiten reconstruir esas tensiones, aunque ninguna es una ventana transparente al pasado.",
+            "Mirar Tenochtitlan como ciudad —y no solo como escenario de 1521— cambia la pregunta. En lugar de asumir que su destrucción fue inevitable, podemos examinar qué instituciones, saberes hidráulicos y redes sociales hicieron posible una capital lacustre de tal complejidad."
+          ],
+          "citations": [
+            "Townsend, Richard F. The Aztecs. Thames & Hudson, 2000.",
+            "Smith, Michael E. The Aztecs. Wiley-Blackwell, 2012.",
+            "Instituto Nacional de Antropología e Historia, Museo del Templo Mayor."
+          ],
+          "questions": [
+            {"question": "¿Qué problemas del entorno resolvían las calzadas, canales y chinampas?", "answer": "Conectaban el islote, facilitaban transporte y abastecimiento, y hacían productivo el paisaje lacustre."},
+            {"question": "¿Por qué conviene comparar crónicas, códices y arqueología?", "answer": "Cada fuente tiene intereses y límites distintos; juntas permiten contrastar afirmaciones."},
+            {"question": "¿Qué se pierde si Tenochtitlan se estudia solo desde la conquista?", "answer": "Se ocultan su historia urbana propia, sus instituciones y las decisiones de sus habitantes."}
+          ]
+        },
+        {
+          "id": "cultura-escuela-atenas-demo",
+          "series": "cultura-universal",
+          "section": "Cultura universal",
+          "title": "La Escuela de Atenas: cómo una pintura imaginó una conversación intelectual",
+          "subtitle": "Rafael convirtió un muro del Vaticano en una escena donde la filosofía clásica dialoga con el Renacimiento.",
+          "excerpt": "Una guía para observar la arquitectura, los gestos y las tensiones entre experiencia, ideas y prestigio cultural.",
+          "published": "2026-12-01",
+          "readTime": "10 min",
+          "tags": ["Rafael", "Renacimiento", "filosofía", "Vaticano"],
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20School%20of%20Athens%20by%20Raffaello%20Sanzio%20da%20Urbino.jpg?width=1800",
+            "alt": "La Escuela de Atenas de Rafael.",
+            "credit": "Rafael, La Escuela de Atenas · dominio público · Wikimedia Commons",
+            "source": "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_by_Raffaello_Sanzio_da_Urbino.jpg"
+          },
+          "body": [
+            "La Escuela de Atenas no es una fotografía de la Antigüedad. Rafael compuso una reunión imposible de pensadores de épocas diferentes para imaginar qué significaba heredar el saber clásico en la Roma del papa Julio II. El fresco forma parte de un programa decorativo en el que cada pared representa una rama del conocimiento.",
+            "En el centro, Platón señala hacia arriba y Aristóteles extiende la mano hacia el mundo visible. El gesto suele leerse como contraste entre formas ideales y observación empírica, aunque la pintura no reduce la filosofía a una oposición sencilla. Alrededor, grupos pequeños discuten geometría, música, astronomía y ética.",
+            "La arquitectura monumental organiza la escena como un espacio común: las líneas de perspectiva conducen la mirada hacia el centro, pero no obligan a quedarse ahí. Rafael llenó los márgenes de figuras que leen, calculan, escriben y debaten. El conocimiento aparece como práctica colectiva, no como monólogo de un genio.",
+            "También hay una afirmación renacentista de presencia. Algunos rostros evocan a artistas contemporáneos de Rafael. En vez de presentar la Antigüedad como un museo cerrado, el fresco afirma que el pasado se vuelve fértil cuando se reinterpreta con las preguntas del presente."
+          ],
+          "citations": [
+            "Hall, Marcia B. Raphael’s School of Athens. Cambridge University Press, 1997.",
+            "Musei Vaticani, Stanze di Raffaello.",
+            "Gombrich, E. H. The Story of Art. Phaidon, 1995."
+          ],
+          "questions": [
+            {"question": "¿Por qué La Escuela de Atenas no debe tomarse como retrato histórico literal?", "answer": "Porque reúne a figuras de épocas distintas para construir una alegoría del saber."},
+            {"question": "¿Cómo utiliza Rafael la perspectiva?", "answer": "Ordena el espacio y concentra la mirada, sin anular los diálogos de los grupos laterales."},
+            {"question": "¿Qué idea del conocimiento propone el fresco?", "answer": "Que se forma mediante discusión, lectura, cálculo y reinterpretación del pasado."}
+          ]
+        },
+        {
+          "id": "actualidad-gobernanza-ia-demo",
+          "series": "actualidad-mundial",
+          "section": "Actualidad mundial",
+          "title": "Gobernar la inteligencia artificial: qué se discute cuando se habla de reglas globales",
+          "subtitle": "La conversación internacional no se reduce a una carrera tecnológica: también trata de derechos, seguridad, competencia y capacidad estatal.",
+          "excerpt": "Un mapa de las preguntas que organizan el debate internacional, preparado como lectura de demostración y no como boletín de última hora.",
+          "published": "2026-12-01",
+          "readTime": "10 min",
+          "tags": ["inteligencia artificial", "regulación", "tecnología", "política pública"],
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Blue%20Marble%2C%20AS17-148-22727.jpg?width=1800",
+            "alt": "Fotografía de la Tierra vista desde el espacio.",
+            "credit": "NASA, The Blue Marble · dominio público · Wikimedia Commons",
+            "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+          },
+          "body": [
+            "Esta lectura de demostración no informa una novedad de última hora. Propone, en cambio, un marco para leer la actualidad: cuando gobiernos y organismos internacionales hablan de inteligencia artificial, discuten reglas para sistemas que ya atraviesan trabajo, educación, servicios públicos y medios.",
+            "Una primera disputa es de derechos. ¿Cómo se documenta una decisión automatizada que afecta a una persona? ¿Quién responde si un sistema discrimina, se equivoca o no explica su resultado? Estas preguntas enlazan la regulación tecnológica con normas ya conocidas de protección de datos, consumo y no discriminación.",
+            "Una segunda disputa es de capacidad. Las reglas pueden favorecer a quienes tienen cómputo, datos, talento y recursos para cumplirlas. Por eso el debate incluye infraestructura pública, investigación abierta y cooperación para que los países no queden reducidos a compradores de tecnología.",
+            "La tercera discusión es de seguridad. Algunos riesgos son cotidianos —fraude, suplantación, desinformación— y otros se relacionan con usos de alto impacto o con investigación avanzada. Leer la actualidad con precisión exige distinguir escenarios posibles de afirmaciones espectaculares y pedir evidencia sobre ambos."
+          ],
+          "citations": [
+            "UNESCO, Recommendation on the Ethics of Artificial Intelligence, 2021.",
+            "OECD AI Principles, 2019.",
+            "NIST, AI Risk Management Framework 1.0, 2023."
+          ],
+          "questions": [
+            {"question": "¿Qué tres ejes organiza esta lectura?", "answer": "Derechos, capacidad institucional y seguridad."},
+            {"question": "¿Por qué una norma técnica puede tener efectos de competencia?", "answer": "Porque cumplirla exige recursos que no todos los actores tienen."},
+            {"question": "¿Qué práctica ayuda a evitar el sensacionalismo tecnológico?", "answer": "Distinguir riesgos observables, escenarios hipotéticos y la evidencia que respalda cada uno."}
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "issue": 0,
+      "isDemo": true,
+      "articles": [
+        {
+          "id": "mexico-archivo-demo",
+          "series": "historia-mexico",
+          "section": "Historia de México",
+          "title": "Archivo de demostración: leer los códices con cuidado",
+          "subtitle": "Una entrada breve del archivo para probar la hemeroteca.",
+          "excerpt": "Contenido de demostración; se sustituirá por lecturas diarias verificadas.",
+          "published": "2026-11-30",
+          "readTime": "4 min",
+          "tags": ["demostración", "códices"],
+          "image": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/Codex%20Mendoza%20folio%202r.jpg?width=1200", "alt": "Ilustración de un códice.", "credit": "Códice Mendoza · dominio público · Wikimedia Commons", "source": "https://commons.wikimedia.org/"},
+          "body": ["Entrada de archivo de demostración. Las ediciones reales conservarán sus citas, bibliografía e imágenes acreditadas."],
+          "citations": ["Demostración de estructura editorial."],
+          "questions": [{"question": "¿Qué indica esta etiqueta?", "answer": "Que el artículo no es una lectura diaria publicada."}]
+        },
+        {
+          "id": "cultura-archivo-demo",
+          "series": "cultura-universal",
+          "section": "Cultura universal",
+          "title": "Archivo de demostración: una imagen y sus contextos",
+          "subtitle": "Una entrada breve para probar filtros y búsqueda.",
+          "excerpt": "Contenido de demostración; se sustituirá por lecturas diarias verificadas.",
+          "published": "2026-11-30",
+          "readTime": "4 min",
+          "tags": ["demostración", "arte"],
+          "image": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20School%20of%20Athens%20by%20Raffaello%20Sanzio%20da%20Urbino.jpg?width=1200", "alt": "Fragmento de una pintura renacentista.", "credit": "Rafael · dominio público · Wikimedia Commons", "source": "https://commons.wikimedia.org/"},
+          "body": ["Entrada de archivo de demostración. La versión real mantendrá pies de imagen y bibliografía."],
+          "citations": ["Demostración de estructura editorial."],
+          "questions": [{"question": "¿Para qué sirve la hemeroteca?", "answer": "Para conservar y reencontrar las lecturas anteriores."}]
+        },
+        {
+          "id": "actualidad-archivo-demo",
+          "series": "actualidad-mundial",
+          "section": "Actualidad mundial",
+          "title": "Archivo de demostración: cómo distinguir un análisis de una alerta",
+          "subtitle": "Una entrada breve para probar la navegación.",
+          "excerpt": "Contenido de demostración; se sustituirá por lecturas diarias verificadas.",
+          "published": "2026-11-30",
+          "readTime": "4 min",
+          "tags": ["demostración", "actualidad"],
+          "image": {"url": "https://commons.wikimedia.org/wiki/Special:FilePath/The%20Blue%20Marble%2C%20AS17-148-22727.jpg?width=1200", "alt": "La Tierra desde el espacio.", "credit": "NASA · dominio público · Wikimedia Commons", "source": "https://commons.wikimedia.org/"},
+          "body": ["Entrada de archivo de demostración. La publicación real incorporará fecha, fuentes y distinción clara entre hechos y análisis."],
+          "citations": ["Demostración de estructura editorial."],
+          "questions": [{"question": "¿Por qué se marca como demostración?", "answer": "Para no confundir esta prueba con actualidad verificada."}]
+        }
+      ]
+    }
+  ]
+}
