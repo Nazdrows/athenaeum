@@ -36,6 +36,23 @@
       safeText(image.alt) + '" loading="lazy" onerror="this.style.opacity=\'0\';this.parentElement.classList.add(\'is-image-unavailable\')">';
   }
 
+  function safeHttps(value) {
+    try {
+      const url = new URL(value);
+      return url.protocol === "https:" ? safeText(url.href) : "";
+    } catch { return ""; }
+  }
+
+  function pictureMarkup(image) {
+    const url = safeHttps(image.url);
+    const source = safeHttps(image.source);
+    if (!url || !source) return "";
+    return '<figure>' +
+      '<img class="reader__image" src="' + url + '" alt="' + safeText(image.alt) + '" loading="lazy">' +
+      '<figcaption class="reader__credit"><a href="' + source + '" target="_blank" rel="noopener noreferrer">' +
+      safeText(image.credit) + "</a></figcaption></figure>";
+  }
+
   function demoLabel(isDemo, words) {
     return isDemo ? '<span class="demo-label">' + (words || "Demo") + "</span>" : "";
   }
@@ -109,21 +126,26 @@
 
   function renderReader(article) {
     if (!article) return;
-    const body = (article.body || []).map((paragraph) => "<p>" + safeText(paragraph) + "</p>").join("");
-    const sources = (article.citations || []).map((citation) => "<li>" + safeText(citation) + "</li>").join("");
+    const pictures = Array.isArray(article.images) ? article.images : (article.image ? [article.image] : []);
+    const paragraphs = article.body || [];
+    const body = paragraphs.map((paragraph, index) => {
+      const imageIndex = Math.floor((index + 1) * pictures.length / Math.max(paragraphs.length, 1));
+      const previous = Math.floor(index * pictures.length / Math.max(paragraphs.length, 1));
+      return "<p>" + safeText(paragraph) + "</p>" + pictures.slice(previous, imageIndex).map(pictureMarkup).join("");
+    }).join("");
+    const sources = (article.citations || []).map((citation) => {
+      if (typeof citation === "string") return "<li>" + safeText(citation) + "</li>";
+      const url = safeHttps(citation.url);
+      return "<li>" + (url ? '<a href="' + url + '" target="_blank" rel="noopener noreferrer">' + safeText(citation.text) + "</a>" : safeText(citation.text)) + "</li>";
+    }).join("");
     const questions = (article.questions || []).map((item) =>
       '<details class="question"><summary>' + safeText(item.question) + "</summary><p>" + safeText(item.answer) + "</p></details>"
     ).join("");
-    const credit = article.image
-      ? '<a href="' + safeText(article.image.source) + '" target="_blank" rel="noopener noreferrer">' + safeText(article.image.credit) + "</a>"
-      : "";
     $("#reader-content").innerHTML =
       '<p class="reader__series">' + safeText(article.section) + demoLabel(article.isDemo, "Contenido demo") + "</p>" +
       '<h1 class="reader__title" id="reader-title">' + safeText(article.title) + "</h1>" +
       '<p class="reader__subtitle">' + safeText(article.subtitle) + "</p>" +
       '<p class="reader__meta">' + dateLabel(article.published) + " · " + safeText(article.readTime) + " de lectura</p>" +
-      imageMarkup(article.image, "reader__image") +
-      '<p class="reader__credit">' + credit + "</p>" +
       '<div class="reader__body">' + body + "</div>" +
       '<section aria-labelledby="biblio-heading"><h2 id="biblio-heading">Bibliografía y fuentes</h2><ul class="reader__bibliography">' + sources + "</ul></section>" +
       '<section aria-labelledby="questions-heading"><h2 id="questions-heading">Tres preguntas opcionales</h2><div class="questions">' + questions + "</div></section>";
@@ -172,9 +194,8 @@
     if (!payload || !Array.isArray(payload.editions) || !payload.editions.length) return false;
     state.editions = payload.editions;
     state.source = source;
-    $("#feed-status").textContent = source === "live"
-      ? "Archivo actualizado desde Google Drive"
-      : "Archivo local de demostración";
+    $("#feed-status").textContent = source === "live" ? "Archivo actualizado desde Google Drive"
+      : source === "github" ? "Archivo de Athenaeum en GitHub" : "Archivo local de demostración";
     renderCover();
     renderEditionSelect();
     renderArchive();
@@ -215,7 +236,8 @@
     attachListeners();
     try {
       const response = await fetch("demo-editions.json", { cache: "no-store" });
-      useFeed(await response.json(), "demo");
+      const payload = await response.json();
+      useFeed(payload, payload.source === "github" ? "github" : "demo");
       loadRemoteFeed();
     } catch {
       $("#edition-note").textContent = "No se pudo cargar el archivo de demostración.";

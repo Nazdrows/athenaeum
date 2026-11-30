@@ -123,6 +123,7 @@ h1 { margin: 0; font: 700 clamp(2.5rem, 5vw, 4.6rem)/.94 var(--serif); letter-sp
 .reader__subtitle { max-width: 43rem; margin: 1.2rem 0 1.6rem; color: var(--muted); font: italic clamp(1.2rem, 2vw, 1.55rem)/1.45 var(--serif); }
 .reader__meta { padding-bottom: 1.1rem; border-bottom: 1px solid var(--line); color: var(--muted); font-size: .82rem; }
 .reader__image { width: 100%; min-height: 13rem; max-height: 31rem; object-fit: cover; margin: 2rem 0 .35rem; background: var(--paper-deep); }
+.reader figure { margin: 0; }
 .reader__credit { margin: 0 0 2rem; color: var(--muted); font-size: .73rem; }
 .reader__credit a { color: inherit; }
 .reader__body { font-family: var(--serif); font-size: var(--reader-size); line-height: 1.78; }
