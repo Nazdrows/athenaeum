@@ -1,0 +1,132 @@
+{
+  "id": "2026-11-30-actualidad-mundial",
+  "series": "actualidad-mundial",
+  "section": "Actualidad mundial",
+  "published": "2026-11-30",
+  "title": "Cinco toneladas de ciencia rumbo a la Estación Espacial Internacional",
+  "subtitle": "La misión Cygnus CRS-25 y el sistema de abastecimiento que sostiene la investigación en órbita.",
+  "excerpt": "Un lanzamiento confirmado el 29 de noviembre permite examinar la logística comercial, los experimentos médicos y la agricultura espacial que acompañan al cargamento.",
+  "readTime": "10 min",
+  "tags": [
+    "espacio",
+    "NASA",
+    "Cygnus XL",
+    "Estación Espacial Internacional",
+    "microgravedad",
+    "logística"
+  ],
+  "body": [
+    "El domingo 29 de noviembre de 2026, a las 10:47 de la mañana en Florida, un Falcon 9 despegó de Cabo Cañaveral con una nave de carga Cygnus XL. El vehículo transportaba cerca de cinco toneladas métricas de suministros y equipo para la Estación Espacial Internacional (EEI). La NASA confirmó posteriormente el despliegue de sus paneles solares. Al día siguiente, 30 de noviembre, informó que la tripulación se preparaba para recibirla; la captura estaba prevista para el 1 de diciembre. [1][2][3]",
+    "El lanzamiento tiene una importancia que no depende de romper un récord de velocidad ni de alcanzar otro planeta. Su valor reside en mantener operativo un laboratorio situado a cientos de kilómetros de la superficie terrestre y en trasladar instrumentos que serán utilizados en investigaciones imposibles de reproducir durante meses en un laboratorio convencional. La misión CRS-25 muestra que buena parte del futuro de la exploración espacial se decide en operaciones que, vistas desde fuera, pueden parecer rutinarias.",
+    "Un laboratorio que necesita camiones espaciales. La Estación Espacial Internacional es una infraestructura científica multinacional, fruto de la colaboración de Estados Unidos, Rusia, Japón, Canadá y los socios europeos representados por la Agencia Espacial Europea. Su ocupación humana continua comenzó en noviembre de 2000. A diferencia de un satélite autónomo, requiere tanto mantenimiento material como atención permanente de una tripulación. [4]",
+    "En una ciudad terrestre, un laboratorio puede recibir reactivos, herramientas y piezas por carretera. En órbita, cada entrega exige colocar una carga en una trayectoria compatible con la estación, asegurar su funcionamiento durante el vuelo y verificar que pueda incorporarse sin poner en peligro al complejo. El transporte es, por tanto, parte del proceso científico. Una investigación de meses puede depender de un aparato que pesa apenas unos kilos o de un componente electrónico que no existe entre los repuestos disponibles.",
+    "CRS significa Commercial Resupply Services, el programa mediante el cual la NASA adquiere servicios de abastecimiento. Las primeras adjudicaciones de este modelo se realizaron en 2008, antes de que terminara el programa del transbordador espacial. Se buscaba desarrollar una capacidad comercial para entregar carga y reducir la dependencia de un único sistema de transporte. [5] La misión número 25 de Cygnus es una expresión de esa transformación, en la que el Estado conserva responsabilidades científicas y de seguridad, pero contrata parte de la infraestructura que necesita.",
+    "En esta ocasión, Northrop Grumman proporciona la nave de carga y SpaceX el cohete que la lleva a órbita. La NASA actúa como cliente del servicio y coordina sus necesidades con las operaciones de la estación. La prensa especializada corroboró el lanzamiento y la separación del vehículo de carga. [6] Esto ilustra que la industria espacial contemporánea funciona mediante cadenas de proveedores e interfaces técnicas, no únicamente mediante una competencia entre empresas por fabricar el cohete más potente.",
+    "Alcanzar la órbita no equivale a llegar a destino. Un vehículo que se desplaza a gran velocidad alrededor de la Tierra no puede aproximarse a otro como lo haría un automóvil en una carretera. La distancia entre ambos cambia con sus trayectorias orbitales. Para encontrarse, deben ajustar progresivamente la geometría de esas trayectorias y reducir su velocidad relativa al acercarse. La navegación precisa importa tanto como la energía necesaria para despegar.",
+    "El procedimiento previsto para CRS-25 utiliza el brazo robótico Canadarm2. Los astronautas supervisarán la llegada de Cygnus y la captura, mientras el personal de control terrestre se encargará de colocar la nave en el puerto del módulo Unity orientado hacia la Tierra. [1][3] Es una distinción relevante: la captura no es lo mismo que la instalación definitiva, y ninguna de las dos se había confirmado al cierre de esta edición. El horario anunciado seguía sujeto a ajustes operativos.",
+    "La nave no se diseñó para devolver su cargamento intacto a la superficie. Según el plan publicado por la NASA, permanecerá unida a la estación hasta mayo de 2027; después partirá con residuos para destruirse durante la reentrada atmosférica. [1] Otros vehículos de abastecimiento cuentan con capacidad de retorno. Esa diferencia modifica la planificación de las investigaciones: para ciertos experimentos son suficientes los datos transmitidos por radio; para otros es indispensable recuperar una muestra física mediante otra misión.",
+    "Por qué un laboratorio espacial es diferente. La expresión gravedad cero puede conducir a una idea equivocada. La atracción gravitatoria terrestre sigue siendo intensa a la altura de la estación. Lo que sucede es que la estación y todo lo que contiene están cayendo conjuntamente alrededor de la Tierra. Esa caída continua permite que una persona, una gota de agua o una pieza de equipo parezcan flotar en el interior. La NASA denomina microgravedad a esta condición de peso aparente muy reducido. [7]",
+    "En un laboratorio terrestre, una suspensión líquida puede separar sus componentes según su densidad. El calentamiento puede producir corrientes porque el líquido caliente asciende y el frío desciende. En microgravedad, la sedimentación y la convección impulsada por diferencias de densidad pierden importancia relativa, mientras adquieren mayor relevancia otros fenómenos, como la difusión y la tensión superficial. Esto no hace desaparecer las leyes físicas; permite examinarlas bajo condiciones diferentes.",
+    "El valor de esta comparación es metodológico. Si un proceso produce resultados distintos en órbita y en la Tierra, los científicos pueden investigar hasta qué punto interviene la gravedad en su comportamiento. Para hacerlo necesitan controles adecuados, mediciones repetibles y protocolos que consideren factores como temperatura, radiación y vibraciones. La mera presencia de un experimento en el espacio no convierte cualquier cambio observado en una consecuencia exclusiva de la microgravedad.",
+    "Del músculo a los tratamientos experimentales. Entre los estudios transportados se encuentra Cardinal Muscle 2.0, cuyo objetivo es evaluar medicamentos ya autorizados para otras afecciones utilizando modelos de tejido muscular humano. El propósito es explorar si pueden limitar el deterioro de los músculos relacionado con el envejecimiento y con las estancias prolongadas fuera de la Tierra. [8] No se trata de administrar un tratamiento experimental a todos los astronautas, sino de estudiar muestras biológicas bajo condiciones controladas.",
+    "Para comprender su interés hay que distinguir entre perder fuerza por permanecer inactivo y modificar el funcionamiento de las células musculares. En la Tierra, una persona mayor puede experimentar cambios simultáneos en movilidad, alimentación, inflamación y metabolismo. En un modelo experimental es posible aislar parte de estos factores. La situación de los astronautas no reproduce perfectamente el envejecimiento humano, pero ofrece una oportunidad de estudiar ciertos mecanismos de pérdida de tejido en un contexto diferente.",
+    "Otro proyecto, DNA Nano B, busca fabricar partículas diminutas inspiradas en la estructura del ADN que podrían servir como vehículos de medicamentos. La cuestión es si la microgravedad permite organizar estas estructuras de manera más uniforme. También viaja Encapsulate-1, que estudia el comportamiento de modelos reducidos de tumores. [8] Los dos proyectos se relacionan con la medicina, pero sus objetivos son distintos: uno se centra en fabricar materiales y el otro en investigar características biológicas de un cáncer.",
+    "La distancia entre un resultado prometedor y una terapia disponible en un hospital sigue siendo considerable. Incluso una partícula que se ensamble de manera ideal en órbita debe demostrar estabilidad, seguridad, distribución adecuada dentro del organismo y una relación favorable entre beneficio y riesgo. Además, la fabricación en condiciones espaciales podría resultar demasiado costosa para determinados usos. Un avance científico puede consistir en comprender el proceso y luego reproducirlo de otra manera en instalaciones terrestres, sin necesidad de enviar cada medicamento al espacio.",
+    "Un huerto para viajar lejos. Ohalo III es un prototipo de instalación de cultivo vegetal que la NASA envió para estudiar métodos de suministro de agua y aprovechamiento del espacio. Su interés es especialmente claro para expediciones de larga duración: si los viajeros no pueden recibir alimentos frescos con frecuencia, producir parte de ellos cerca de donde viven podría complementar las reservas transportadas desde la Tierra. [9]",
+    "Una planta necesita luz, agua, minerales, dióxido de carbono y condiciones adecuadas para respirar. En órbita aparece un desafío adicional: las raíces no reciben agua de la misma manera que en una maceta terrestre. La distribución del líquido depende de la capilaridad, las propiedades del sustrato y el diseño de los conductos. Demasiada agua puede perjudicar el intercambio de gases alrededor de las raíces; demasiado poca puede interrumpir el crecimiento. El problema no es únicamente botánico, sino también de ingeniería.",
+    "Un sistema agrícola para un hábitat remoto tendría que demostrar que es confiable, utiliza cantidades razonables de electricidad y agua, y puede funcionar sin exigir demasiadas horas de trabajo de la tripulación. Un kilogramo de verduras no basta para evaluar el éxito si para producirlo se han consumido recursos desproporcionados. Ohalo III sirve para investigar una parte de este problema, no para demostrar que una futura colonia lunar será autosuficiente. El rendimiento real tendrá que medirse una vez que se instale y opere el equipo.",
+    "También importa la seguridad de los viajeros. La misión lleva un dispositivo de monitoreo de radiación llamado ARES, que se probará como parte del desarrollo de tecnologías para expediciones futuras. [8] Una alarma de radiación no elimina la radiación, pero puede aportar información sobre la exposición. La diferencia entre detectar un riesgo y evitarlo es fundamental: un sensor útil debe integrarse con procedimientos de respuesta, arquitectura del hábitat y medidas de protección que sean apropiadas para el entorno.",
+    "Una estación que no durará para siempre. La infraestructura orbital actual envejece y la NASA mantiene un plan de transición hacia estaciones comerciales en órbita terrestre baja alrededor del final de la vida operativa de la EEI, previsto para 2030. El objetivo declarado de la agencia consiste en convertirse en cliente de servicios orbitales entre otros posibles compradores. [10] Esta estrategia todavía depende de que existan instalaciones alternativas capaces de satisfacer requisitos técnicos, científicos y de seguridad.",
+    "Desde una perspectiva económica, el desafío consiste en encontrar demanda suficiente. Un cohete, una estación y un laboratorio representan costos muy distintos. Una empresa puede desarrollar un transporte eficiente y, aun así, no encontrar clientes dispuestos a financiar una instalación de investigación durante varios años. El sector público puede apoyar la creación de un mercado, pero no garantizar que la demanda privada futura sea suficiente. La experiencia de CRS-25 permite observar una actividad comercial respaldada por una necesidad concreta y recurrente, no una demostración de que todos los proyectos espaciales sean rentables.",
+    "Escenarios y señales que conviene observar. El escenario inmediato, condicionado al cumplimiento del plan de vuelo, es que Cygnus sea instalada en Unity y que comiencen las operaciones de descarga. El éxito del lanzamiento permite avanzar hacia esa fase, pero no elimina la posibilidad de ajustes. Los resultados científicos requerirán periodos mucho más largos: primero se deben instalar y calibrar instrumentos; luego ejecutar los experimentos, analizar datos y comparar los resultados con sus controles. Una eventual publicación revisada por especialistas será más informativa que el anuncio inicial de lanzamiento.",
+    "En el mediano plazo, algunas tecnologías podrían servir para diseñar sistemas de cultivo, realizar mediciones ambientales más útiles o modificar procesos de laboratorio. Otras podrían no alcanzar las expectativas iniciales. Las dos posibilidades forman parte de la investigación. Si los resultados no justifican un método de fabricación orbital, por ejemplo, seguirán ayudando a determinar dónde conviene invertir los recursos en adelante. El criterio científico no es que cada proyecto produzca un descubrimiento espectacular, sino que aporte evidencia evaluable.",
+    "Conclusión. La misión CRS-25 permite entender la exploración espacial como un sistema de operaciones que conecta investigación, infraestructura, cooperación internacional y economía. Detrás de cada fotografía de un lanzamiento existen científicos que diseñan experimentos, ingenieros que mantienen el equipo y operadores que planifican su llegada. Al 30 de noviembre de 2026, el acontecimiento confirmado es el viaje de un nuevo cargamento rumbo a la estación, no la obtención de sus resultados. El futuro del laboratorio dependerá de la continuidad de esa cadena de trabajo.",
+    "Para valorar la misión, conviene dejar de considerar el espacio como un lugar reservado a las hazañas extraordinarias y verlo también como un entorno de investigación que requiere disciplina cotidiana. La principal aportación de estas cinco toneladas no puede pesarse únicamente en una báscula: está en las preguntas que permitirán formular y en las hipótesis que los científicos tendrán oportunidad de poner a prueba. De eso depende que una entrega de suministros termine convirtiéndose, meses o años después, en conocimiento aprovechable."
+  ],
+  "citations": [
+    {
+      "text": "NASA, NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25, 29 de noviembre de 2026.",
+      "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/"
+    },
+    {
+      "text": "NASA, Cygnus XL Deploys Solar Arrays and Orbits Earth Toward Station, 29 de noviembre de 2026.",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/29/cygnus-xl-deploys-solar-arrays-and-orbits-earth-toward-station/"
+    },
+    {
+      "text": "NASA, Crew Awaits Cargo Mission Arrival, Conducts Advanced Health Checks, 30 de noviembre de 2026.",
+      "url": "https://www.nasa.gov/blogs/spacestation/2026/11/30/crew-awaits-cargo-mission-arrival-conducts-advanced-health-checks/"
+    },
+    {
+      "text": "NASA, International Space Station Facts and Figures.",
+      "url": "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/"
+    },
+    {
+      "text": "NASA, Commercial Resupply Services Overview.",
+      "url": "https://www.nasa.gov/commercial-resupply-services-overview/"
+    },
+    {
+      "text": "Mike Wall, SpaceX Falcon 9 rocket launches private Cygnus XL cargo craft to the ISS, Space.com, 29 de noviembre de 2026.",
+      "url": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25"
+    },
+    {
+      "text": "NASA Glenn Research Center, What is Microgravity?",
+      "url": "https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/"
+    },
+    {
+      "text": "Joseph Zakrzewski, NASA’s Northrop Grumman CRS-25 Mission Overview, NASA, 24 de noviembre de 2026.",
+      "url": "https://www.nasa.gov/missions/station/nasas-northrop-grumman-crs-25-mission-overview/"
+    },
+    {
+      "text": "NASA Science Editorial Team, NASA’s NG-25 Mission to Launch Pioneering Space Crops Research, 27 de noviembre de 2026.",
+      "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/"
+    },
+    {
+      "text": "NASA, FAQs: The International Space Station Transition Plan.",
+      "url": "https://www.nasa.gov/faqs-the-international-space-station-transition-plan/"
+    },
+    {
+      "text": "NASA, Images and Media Usage Guidelines.",
+      "url": "https://www.nasa.gov/nasa-brand-center/images-and-media/"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://cdn.mos.cms.futurecdn.net/vKATjeACSQBjBHdbLTiZaA.jpg",
+      "source": "https://www.space.com/space-exploration/launches-spacecraft/spacex-falcon-9-launch-cygnus-xl-cargo-spacecraft-crs-ng-25",
+      "alt": "Separación del Cygnus XL NG-25 en órbita, 29 de noviembre de 2026. Imagen documental de la misión de esta edición.",
+      "credit": "NASA, despliegue de Cygnus XL NG-25, 29/11/2026; reproducida por Space.com con crédito NASA. Uso editorial permitido según NASA Images and Media Usage Guidelines; sin implicar respaldo institucional."
+    },
+    {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/The_station_pictured_from_the_SpaceX_Crew_Dragon_2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_2.jpg",
+      "alt": "Mosaico fotográfico de la Estación Espacial Internacional desde Crew Dragon Endeavour, 8 de noviembre de 2021. Imagen de archivo.",
+      "credit": "NASA, The station pictured from the SpaceX Crew Dragon 2, jsc2021e064214_alt. Dominio público en Estados Unidos; Wikimedia Commons."
+    },
+    {
+      "url": "https://images-assets.nasa.gov/image/iss075e0190241/iss075e0190241~orig.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Cygnus_XL_cargo_spacecraft_is_held_in_the_grip_of_the_Canadarm2_robotic_arm_(iss075e0190241).jpg",
+      "alt": "Un Cygnus XL anterior sujeto por Canadarm2 antes de su liberación, 9 de octubre de 2026. No corresponde a la llegada aún pendiente de CRS-25.",
+      "credit": "NASA/Anil Menon, iss075e0190241. Dominio público en Estados Unidos; archivo NASA y Wikimedia Commons."
+    },
+    {
+      "url": "https://images-assets.nasa.gov/image/iss075e0227021/iss075e0227021~orig.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Red_Russian_kale_and_Dragoon_lettuce_grow_aboard_the_International_Space_Station_for_the_ISSGardens_investigation_(iss075e0227021).jpg",
+      "alt": "Col rizada y lechuga cultivadas en la EEI en ISSGardens, 19 de octubre de 2026. Investigación anterior e independiente de Ohalo III.",
+      "credit": "NASA/Anil Menon, iss075e0227021, Red Russian kale and Dragoon lettuce grow aboard the ISS. Dominio público en Estados Unidos; archivo NASA y Wikimedia Commons."
+    }
+  ],
+  "questions": [
+    {
+      "question": "¿Por qué es insuficiente confirmar que un cohete colocó una nave en órbita para afirmar que una misión de abastecimiento fue exitosa?",
+      "answer": "También se requiere la aproximación, captura o acoplamiento, instalación y entrega segura del equipo; cada etapa tiene riesgos y condiciones propias."
+    },
+    {
+      "question": "¿Cómo puede una investigación en microgravedad contribuir a la medicina terrestre sin que resulte necesario fabricar todos los medicamentos en órbita?",
+      "answer": "Puede aislar variables físicas, revelar mecanismos de ensamblaje o deterioro celular y orientar procesos y tratamientos que después se prueben, optimicen y produzcan en la Tierra."
+    },
+    {
+      "question": "¿Qué indicadores utilizarías para evaluar si la logística comercial y los sistemas de cultivo orbital pueden sostener una estación o una expedición futura?",
+      "answer": "Confiabilidad, costo total, demanda recurrente, disponibilidad de proveedores y repuestos, consumo de energía y agua, rendimiento de los cultivos, seguridad y tiempo de trabajo de la tripulación."
+    }
+  ]
+}
