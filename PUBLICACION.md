@@ -22,6 +22,8 @@ Cada archivo contiene un objeto JSON UTF-8 con:
 - title, subtitle, excerpt y readTime: textos.
 - tags: arreglo de etiquetas.
 - body: arreglo de párrafos de texto, con citas identificadas como [1], [2], etc.
+  El cuerpo debe tener al menos 1,600 palabras; el objetivo editorial es de
+  1,800 a 2,200 palabras por artículo, sin contar bibliografía ni preguntas.
 - citations: arreglo de objetos con text y url HTTPS. Los números de las citas
   corresponden al orden en esta lista.
 - images: al menos cuatro objetos con url, source (enlaces HTTPS), alt y credit
