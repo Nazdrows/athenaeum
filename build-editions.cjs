@@ -40,6 +40,8 @@ function articleFrom(file, date, series, section) {
   }
   if (!Array.isArray(a.body) || a.body.length < 2) throw new Error(file + ": cuerpo incompleto");
   a.body.forEach((p) => requireString(p, "body", file));
+  const wordCount = a.body.join(" ").match(/[\p{L}\p{N}]+(?:[’'-][\p{L}\p{N}]+)*/gu)?.length || 0;
+  if (wordCount < 1600) throw new Error(file + ": la lectura necesita al menos 1,600 palabras; tiene " + wordCount);
   if (!Array.isArray(a.citations) || !a.citations.length) throw new Error(file + ": faltan fuentes");
   a.citations.forEach((citation) => {
     if (!citation || typeof citation !== "object") throw new Error(file + ": cada fuente necesita texto y enlace");
