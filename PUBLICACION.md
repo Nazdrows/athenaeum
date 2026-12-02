@@ -26,16 +26,16 @@ Cada archivo contiene un objeto JSON UTF-8 con:
   1,800 a 2,200 palabras por artículo, sin contar bibliografía ni preguntas.
 - citations: arreglo de objetos con text y url HTTPS. Los números de las citas
   corresponden al orden en esta lista.
-- images: al menos cuatro objetos con url, source (enlaces HTTPS), alt y credit
+- images: al menos tres objetos con url, source (enlaces HTTPS), alt y credit
   (autor, título, licencia y atribución). Solo publicar imágenes cuyo permiso de
   publicación pública se haya verificado en la fuente.
 - questions: exactamente tres objetos con question y answer.
 
 La validación comprueba estructura, no verifica hechos ni licencias. Cada tarea
 debe verificar ambas cosas antes de escribir. Si no encuentra suficiente
-evidencia o las cuatro imágenes, no debe publicar contenido incompleto.
+evidencia o las tres imágenes, no debe publicar contenido incompleto.
 Reintentar solo después de comprobar si su archivo ya existe; ante conflicto de
 versiones, releer y reintentar sin sobrescribir artículos ajenos.
 
-Las tareas antiguas no se han modificado y el acceso en una ejecución programada
-todavía debe probarse antes de utilizar esta estructura.
+Las tareas diarias están conectadas. Una prueba de escritura programada tuvo éxito;
+la publicación diaria completa requiere verificar cada ejecución.
