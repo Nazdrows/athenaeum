@@ -53,7 +53,7 @@ function articleFrom(file, date, series, section) {
     requireString(q.question, "questions.question", file);
     requireString(q.answer, "questions.answer", file);
   });
-  if (!Array.isArray(a.images) || a.images.length < 4) throw new Error(file + ": se requieren cuatro imágenes acreditadas");
+  if (!Array.isArray(a.images) || a.images.length < 3) throw new Error(file + ": se requieren tres imágenes acreditadas");
   a.images.forEach((image) => {
     httpsUrl(image.url, "image.url", file);
     httpsUrl(image.source, "image.source", file);
