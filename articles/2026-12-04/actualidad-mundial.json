@@ -1,0 +1,99 @@
+{
+  "id": "2026-12-04-actualidad-mundial",
+  "series": "actualidad-mundial",
+  "section": "Actualidad mundial",
+  "published": "2026-12-04",
+  "title": "La estrella que delata al agujero negro: lo que acaba de encontrar Gaia",
+  "subtitle": "La nueva entrega de datos de la misión europea elevó de tres a 26 su lista de sistemas de alta confianza con agujeros negros inactivos. Lo extraordinario es cómo los encontró.",
+  "excerpt": "El 2 de diciembre la Agencia Espacial Europea abrió el cuarto catálogo de Gaia. Entre miles de millones de fuentes surgieron 23 nuevos sistemas candidatos a albergar agujeros negros inactivos, detectados por el movimiento de sus estrellas compañeras.",
+  "readTime": "10 min",
+  "tags": [
+    "Astronomía",
+    "Gaia",
+    "Agujeros negros",
+    "Vía Láctea",
+    "Astrometría",
+    "Ciencia"
+  ],
+  "body": [
+    "Una estrella parece seguir su camino por la Vía Láctea. Si se mide su posición una vez, nada en ella llama la atención. Al medirla de nuevo, y otra vez durante años, la historia cambia: después de descontar el desplazamiento que cabría esperar, queda un vaivén. La estrella se adelanta, cambia de dirección aparente y regresa. ¿Alrededor de qué? En ciertos casos, allí donde debería verse a su compañera no aparece una fuente de luz capaz de explicar el tirón. El objeto no se anuncia con un destello. Se delata por la trayectoria que le impone a otro.",
+    "El 2 de diciembre de 2026, la Agencia Espacial Europea (ESA) abrió Gaia Data Release 4, o DR4. Entre sus primeros resultados destacó un catálogo de 26 sistemas binarios de alta confianza con un posible agujero negro de masa estelar. Tres ya se conocían; 23 son nuevos. La ESA presenta el resultado como un descubrimiento, mientras que el trabajo técnico conserva el lenguaje de candidatos de alta confianza y explica por qué otras señales no superaron el filtro. La distinción importa: el hallazgo no es una foto de 23 agujeros negros. Es una colección de indicios dinámicos sólidos, susceptibles de nuevas comprobaciones. [1] [2]",
+    "El catálogo se nutre de 66 meses de observaciones, de julio de 2014 a enero de 2020, no de los once años completos de la misión. Gaia terminó sus observaciones en 2025. Parte de lo que se hizo público esta semana llevaba años registrado: convertirlo en resultados exigía calibrar instrumentos, resolver posiciones y órbitas y separar errores de señales físicas. El Instituto Leibniz de Astrofísica de Potsdam, uno de los centros que distribuyen el catálogo, documenta tanto el periodo cubierto como el inventario de tablas. La noticia no es que el telescopio haya vuelto a encenderse: es que ya se puede trabajar con una parte mayor de su legado. [1] [3]",
+    "El problema de buscar algo que no brilla. Un agujero negro de masa estelar puede quedar tras la evolución y el colapso de una estrella masiva. Si se encuentra en pareja y recibe gas de su compañera, la materia que se calienta a su alrededor puede emitir rayos X o radiación en otras bandas. Esa luz procede de afuera del agujero negro, no del interior. Las búsquedas basadas en emisión seleccionan así a los sistemas que tienen materia radiando de forma detectable y pasan por alto a otros que pueden ser igual de masivos. [1] [2]",
+    "En los sistemas que interesan a Gaia, el par está separado: la estrella visible no está alimentando al agujero negro al ritmo necesario para producir la señal intensa que suele atraer la atención. Inactivo describe esa escasez de emisión asociada a la acreción. No significa que el objeto tenga la gravedad apagada, esté quieto o vaya a permanecer así para siempre. Cambiar el método de búsqueda no vuelve luminoso al agujero negro; vuelve mensurable lo que provoca en su vecindad. [1] [2]",
+    "Leer un vaivén sin confundirlo con otro. La astrometría mide posiciones y movimientos aparentes en el cielo. Si una estrella se desplaza respecto a sus vecinas, parte del cambio corresponde a su movimiento propio. También hay un pequeño desplazamiento que se repite cada año porque Gaia observa desde distintas posiciones a medida que acompaña a la Tierra alrededor del Sol: eso es la paralaje. Puedes reconocer el principio al alternar el ojo con el que miras un dedo levantado; el dedo parece moverse respecto al fondo aunque esté inmóvil. En el cielo, esta diferencia de perspectiva permite estimar la distancia. [1] [3]",
+    "Una órbita binaria añade una señal diferente. Ninguno de los dos cuerpos gira exactamente alrededor del centro del otro: ambos se mueven en torno a su centro de masa común. Cuando uno aporta casi toda la luz, su posición medida puede dibujar parte de esa órbita. Si la distancia es conocida, un desplazamiento angular se puede traducir a una escala física. Luego se relacionan el tamaño de la trayectoria, su periodo y la geometría del sistema con las masas que podrían producirla. Dos sistemas con la misma amplitud aparente no tienen por qué ser equivalentes: uno puede estar más lejos, o podemos estar viéndolo desde otro ángulo. [2]",
+    "Una medición espectroscópica agrega información que no brinda el mapa de posiciones. Según la estrella se acerca o se aleja de nosotros, las líneas de su espectro sufren un desplazamiento Doppler. La velocidad radial que se deduce de él mide el movimiento en nuestra línea de visión; la astrometría registra la parte proyectada en el cielo. Si los dos tipos de datos encajan con la misma órbita, la hipótesis gana respaldo. Para algunas fuentes, el equipo contrastó predicciones orbitales de Gaia con espectros obtenidos desde observatorios terrestres. Aun un buen acuerdo puede abarcar una fracción del ciclo, de modo que observar durante más tiempo sigue siendo valioso. [2]",
+    "Por qué no basta con una estrella que se mueve. En un universo lleno de estrellas dobles, es común que algo tire de otra cosa. Lo raro es que el cuerpo oculto parezca muy masivo sin producir la luz que normalmente acompañaría a una estrella de esa masa. El equipo seleccionó órbitas bien determinadas y compañeros invisibles estimados en más de cinco masas solares y más de dos veces la masa de la estrella luminosa. No se trata de un límite universal que defina a un agujero negro: es un criterio del catálogo para obtener una muestra conservadora. [2]",
+    "Los autores examinaron también si un sistema más complicado podría engañar a la medición, por ejemplo, si lo que parece un solo compañero oscuro es un par de estrellas ordinarias que no se distinguen por separado. Un descenso en el brillo, por sí solo, tampoco demostraría nada: la propia estrella puede variar o la luz medida puede mezclar fuentes. De ahí que el archivo conserve candidatos inciertos y refutados aparte de los 26 casos sólidos. Publicar las señales descartadas hace visible algo que el número final oculta: cómo se pone a prueba una explicación alternativa antes de darle un nombre espectacular a un objeto. [2]",
+    "Qué encontró en concreto el equipo. Veinte de los 26 pares tienen periodos orbitales de unos 600 a 3,000 días. Es decir, en muchos hay que esperar entre año y medio y más de ocho años para completar una vuelta. Otros siguen órbitas más rápidas; uno, de menos de dos días. La selección se obtuvo combinando distintos tipos de soluciones y no todos los pares fueron medidos de la misma manera. Esta diversidad es más informativa que un simple aumento en la cuenta: permite comparar qué clases de sistemas entran al catálogo y cuáles siguen casi fuera del alcance de sus mediciones. [2]",
+    "Dos casos explican por qué el comunicado tuvo repercusión. El compañero invisible más masivo de la muestra ronda las 37 masas solares; no es el agujero negro más masivo de la Vía Láctea, sino el más masivo dentro de esta búsqueda de agujeros negros estelares inactivos. El candidato más cercano está a unos 200 pársecs, poco más de 650 años luz. Su compañera visible es una enana blanca, el remanente denso de una estrella que agotó su combustible. Cerca, en este caso, es una categoría astronómica, no un juicio de riesgo. Son dos sistemas distintos y sus récords corresponden a dos mediciones distintas. [1] [2]",
+    "El antecedente ayuda a ver cómo se corrige un catálogo. En 2024, el Observatorio Europeo Austral anunció que Gaia BH3, identificado en datos preliminares, tenía una masa estimada de unas 33 masas solares. En el nuevo estudio la estimación para ese mismo objeto ronda las 31. Una cifra publicada no queda grabada en piedra: depende de las observaciones disponibles, la solución orbital y la valoración de sus incertidumbres. BH3 ya era conocido y no debe contarse como uno de los 23 nuevos. [2] [4]",
+    "Una pareja sobreviviente es una pista sobre el pasado. El problema no termina al calcular la masa. Para obtener una binaria como las de Gaia, la estrella progenitora tuvo que evolucionar y dejar un resto compacto, y el sistema tuvo que retener o adquirir una compañera. Si el proceso altera demasiado la órbita, el par puede separarse. Si las estrellas intercambian materia, también cambian las masas y la separación. La forma actual de la órbita y el tipo de compañera no revelan solos lo que pasó, pero ayudan a descartar explicaciones que predicen parejas mucho más cerradas o trayectorias muy distintas. [2] [5]",
+    "Un segundo equipo comparó la muestra con simulaciones de dos rutas. Una contempla binarias que evolucionan relativamente aisladas; otra, encuentros entre estrellas y objetos compactos en cúmulos, donde una interacción puede cambiar integrantes u órbitas. Sus cálculos favorecen que ambas rutas contribuyan. Es una interpretación condicionada por el modelo, no el registro del nacimiento de cada agujero negro. Una órbita alargada puede inclinar la balanza estadística hacia cierto escenario sin permitir afirmar, para un sistema concreto, que nació en un cúmulo. Los propios resultados dejan casos sin asignación clara. [5]",
+    "Los que detecta Gaia no son todos los que existen. La búsqueda requiere una compañera visible cuyos movimientos dejen una señal medible. Una pareja demasiado lejana, una estrella tenue o una órbita mal cubierta puede quedar fuera. Un agujero negro solitario, sin estrella a la que pueda hacer oscilar, ni siquiera se buscaría del mismo modo. La cifra de 26 describe lo que pasó los filtros de este estudio. Extrapolarla a la Vía Láctea exige estimar cuánto cielo, cuántas estrellas y qué tipos de órbita eran accesibles al método. [2] [3]",
+    "Por eso la cifra que los autores plantean para la población galáctica, del orden de cien mil o más binarias con agujeros negros inactivos, debe leerse como una estimación exploratoria, no como un censo. Otros equipos pueden aplicar criterios diferentes, buscar señales más débiles o calcular de otra forma los objetos perdidos. Reuters, que entrevistó a investigadores de la misión, destacó el mismo contraste: encontrar las parejas es un resultado observacional; explicar cómo se formaron sigue siendo un problema abierto. [2] [5] [6]",
+    "El nuevo catálogo tiene además el valor de decirle a otros telescopios dónde mirar y qué poner a prueba. Un espectro adicional puede medir una velocidad en la parte de la órbita peor cubierta; una serie más larga puede comprobar si el movimiento se repite; una estimación mejor de la estrella luminosa puede afinar la masa del objeto oscuro. La lista ordena ese trabajo sin resolverlo por adelantado. También obliga a tratar los casos anómalos como datos que pueden cambiar las conclusiones, no como rarezas que desaparecen al promediar. [2] [3]",
+    "El logro de Gaia se entiende mejor al volver a la estrella del principio. Vista una vez, apenas destaca entre las demás. Vista con paciencia y comparada con un modelo que podría ser refutado, permite medir el efecto de algo que no vemos. Ese es el cambio que trae esta edición del archivo: el silencio en rayos X deja de ser un punto ciego absoluto y se convierte en una clase de sistemas que ya se puede estudiar. La siguiente pregunta no es cuántos récords batirá Gaia, sino qué parte de la historia de las estrellas masivas se vuelve legible al contar también a sus compañeros invisibles. [1] [2] [5]"
+  ],
+  "citations": [
+    {
+      "text": "Agencia Espacial Europea (ESA). Gaia unveils two-billion-star map of our galaxy and beyond, 2 de diciembre de 2026.",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+    },
+    {
+      "text": "Gaia Collaboration y colaboradores. Gaia Data Release 4: Dormant black holes discovered in binaries, prepublicación técnica, 2 de diciembre de 2026.",
+      "url": "https://arxiv.org/abs/2612.04279"
+    },
+    {
+      "text": "Leibniz Institute for Astrophysics Potsdam (AIP). Gaia Data Release 4: documentación y distribución de los datos.",
+      "url": "https://gaia.aip.de/cms/data/gdr4/"
+    },
+    {
+      "text": "Observatorio Europeo Austral (ESO). Most massive stellar black hole in our galaxy found, 16 de abril de 2024.",
+      "url": "https://www.eso.org/public/news/eso2408/"
+    },
+    {
+      "text": "Marín Pina y colaboradores. Evidence of cluster-dynamical effects in the formation of Gaia DR4 black holes, prepublicación, 2 de diciembre de 2026.",
+      "url": "https://arxiv.org/abs/2612.04307"
+    },
+    {
+      "text": "Reuters. Gaia telescope data offers most extensive survey yet of the Milky Way, 2 de diciembre de 2026.",
+      "url": "https://www.reuters.com/science/gaia-telescope-data-offers-most-extensive-survey-yet-milky-way-2026-12-02/"
+    }
+  ],
+  "images": [
+    {
+      "url": "https://media.esa.int/global/public/common/image/2026/11/402824/image-thumb__402824__fit_large/lr-blackholes-collage-final.87c6f614.webp",
+      "source": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes",
+      "alt": "Mapa en tres paneles: los tres agujeros negros anteriormente conocidos por Gaia se señalan en amarillo y los 23 nuevos sistemas en blanco. El panel inferior derecho amplía el entorno solar.",
+      "credit": "Gaia’s new data release reveals 23 dormant black holes. ESA/Gaia/DPAC; agradecimientos a Sébastien Faes y Pasquale Panuzzo. CC BY-SA 3.0 IGO."
+    },
+    {
+      "url": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__fit_large/gaia-dr4-rgb-cartesian-2000x1000.6ca46ae2.webp",
+      "source": "https://www.esa.int/media/about-us/directorates/science/gaia/the-milky-way-in-full-colour-from-gaia-s-data-release-4",
+      "alt": "Mapa en color de la luz estelar detectada por Gaia; los carriles oscuros en el plano galáctico corresponden a nubes de gas y polvo, no a los agujeros negros del estudio.",
+      "credit": "The Milky Way in full colour from Gaia’s Data Release 4. ESA/Gaia/DPAC; agradecimientos a Sandro Moreira, Andre Moitinho y GAVS. CC BY-SA 3.0 IGO."
+    },
+    {
+      "url": "https://media.esa.int/global/public/common/image/2026/11/402805/image-thumb__402805__fit_large/gaia-dr4-nsrc-hammer-8000x4000.d179850d.webp",
+      "source": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-data-release-4-stars-per-pixel-of-milky-way",
+      "alt": "Mapa en blanco y negro de la cantidad de estrellas por píxel registradas por Gaia. A diferencia de la imagen en color, esta visualización mide el número de fuentes, no su brillo acumulado.",
+      "credit": "Gaia Data Release 4: stars per pixel of Milky Way. ESA/Gaia/DPAC; agradecimientos a Sandro Moreira y Andre Moitinho. CC BY-SA 3.0 IGO."
+    }
+  ],
+  "questions": [
+    {
+      "question": "Si dos estrellas presentan el mismo vaivén angular pero están a distancias diferentes, ¿por qué no esperas que sus compañeras invisibles tengan la misma masa?",
+      "answer": "La distancia cambia la escala física de los desplazamientos. Además, se necesitan el periodo, la orientación orbital y una estimación de la masa de la estrella luminosa para inferir la del compañero."
+    },
+    {
+      "question": "¿Cómo usarías las mediciones de velocidad radial para decidir si el vaivén de una estrella se debe a una compañera real?",
+      "answer": "Buscaría un patrón Doppler compatible en periodo y fase con la órbita astrométrica, con suficientes mediciones repartidas en el ciclo para probar también explicaciones alternativas."
+    },
+    {
+      "question": "Si las órbitas cortas y las largas entran al catálogo con distinta facilidad, ¿qué exigirías antes de comparar cuántos sistemas se forman en cúmulos y cuántos de forma aislada?",
+      "answer": "Estimaría la probabilidad de detectar cada tipo de sistema y confrontaría ambas poblaciones con esa misma selección. La diferencia entre casos detectados y población real no se corrige comparando los conteos brutos."
+    }
+  ]
+}
